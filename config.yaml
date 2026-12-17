@@ -1,0 +1,21 @@
+name: "Meu Caderno Chef"
+slug: "meu_caderno_chef"
+version: "2.7.1"
+description: "Caderno de receitas com banco de dados persistente e armazenamento de fotos no servidor."
+startup: application
+boot: auto
+init: false
+arch:
+  - amd64
+  - aarch64
+  - armv7
+  - armhf
+  - i386
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:book-open-page-variant
+panel_title: "Caderno Chef"
+options:
+  groq_api_key: ""
+schema:
+  groq_api_key: password?
